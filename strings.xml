@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Signal Detector</string>
+    <string name="value_unavailable">--</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="retry">Retry</string>
+    <string name="permission_denied_message">This app requires Phone and Location permissions to access cellular network data. The location permission is strictly required by Android to read cell tower information.</string>
+</resources>

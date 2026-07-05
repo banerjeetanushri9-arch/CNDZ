@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand color — deep blue-violet -->
+    <color name="colorPrimary">#1A237E</color>
+    <color name="colorPrimaryDark">#0D1452</color>
+    <color name="colorPrimaryVariant">#283593</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <!-- Secondary accent — electric cyan -->
+    <color name="colorSecondary">#00E5FF</color>
+    <color name="colorSecondaryVariant">#00B2CC</color>
+    <color name="colorOnSecondary">#000000</color>
+
+    <!-- Background colors -->
+    <color name="colorBackground">#0A0E2A</color>
+    <color name="colorSurface">#151A3D</color>
+    <color name="colorSurfaceVariant">#1E2448</color>
+    <color name="colorOnBackground">#FFFFFF</color>
+    <color name="colorOnSurface">#FFFFFF</color>
+
+    <!-- Card colors -->
+    <color name="colorCardBackground">#1A2050</color>
+    <color name="colorCardBorder">#2D3470</color>
+    <color name="colorCardHeader">#00E5FF</color>
+
+    <!-- Text colors -->
+    <color name="colorTextPrimary">#FFFFFF</color>
+    <color name="colorTextSecondary">#B0BEC5</color>
+    <color name="colorTextLabel">#78909C</color>
+    <color name="colorTextValue">#E3F2FD</color>
+
+    <!-- Signal quality colors (match SignalQuality enum) -->
+    <color name="qualityExcellent">#4CAF50</color>
+    <color name="qualityGood">#8BC34A</color>
+    <color name="qualityFair">#FFC107</color>
+    <color name="qualityWeak">#FF9800</color>
+    <color name="qualityVeryWeak">#F44336</color>
+    <color name="qualityNoSignal">#9E9E9E</color>
+
+    <!-- Divider / border -->
+    <color name="colorDivider">#2D3470</color>
+
+    <!-- Error state -->
+    <color name="colorError">#CF6679</color>
+
+    <!-- Status bar -->
+    <color name="colorStatusBar">#0D1452</color>
+</resources>
